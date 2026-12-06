@@ -55,10 +55,64 @@ def manual_caption(text: str) -> dict:
             "zalo_description": text[:250], "zalo_body": text}
 
 
+OPENINGS = {
+    "morning": ["☀️ CHÀO NGÀY MỚI – DEAL SỐC ĐÃ LÊN KỆ!",
+                "🌅 Sáng nay mua sắm gì? Ưu đãi cực hời đang chờ bạn!"],
+    "noon": ["🔥 GIỜ VÀNG GIÁ SỐC BUỔI TRƯA!",
+             "⏰ Nghỉ trưa săn deal – giá tốt chỉ trong khung giờ này!"],
+    "afternoon": ["💥 DEAL CHIỀU NAY – GIẢM GIÁ CỰC MẠNH!",
+                  "🛒 Chiều rảnh ghé ngay – ưu đãi đang chờ!"],
+    "evening": ["🌙 GIỜ VÀNG BUỔI TỐI – SĂN DEAL NGAY!",
+                "🎉 Tối nay mua gì? Giá sốc chỉ có tại cửa hàng!"],
+}
+
+
+def _period(hhmm: str) -> str:
+    h = int(hhmm[:2])
+    return "morning" if h < 11 else "noon" if h < 14 else "afternoon" if h < 17 else "evening"
+
+
+def template_caption(cfg: dict, item: PostItem) -> dict:
+    """Caption MIỄN PHÍ, không cần AI: câu mở đầu theo khung giờ + thông tin cửa hàng."""
+    store = cfg["stores"][item.store]
+    options = OPENINGS[_period(item.hhmm)]
+    opening = options[int(item.date) % len(options)]
+    when = f"{item.hhmm[:2]}h{item.hhmm[2:]} ngày {item.date[6:]}/{item.date[4:6]}"
+    tags = " ".join(store.get("hashtags", []) + cfg.get("brand_hashtags", []))
+    contact = []
+    if store.get("address"):
+        contact.append(f"📍 {store['address']}")
+    if store.get("hotline"):
+        contact.append(f"☎️ Hotline/Zalo: {store['hotline']}")
+    contact_text = "\n".join(contact)
+    body = (f"{opening}\n"
+            f"👉 Ưu đãi khung {when} tại {store['name']}.\n"
+            f"✅ Xem chi tiết sản phẩm và giá trong ảnh.\n"
+            f"✅ Số lượng có hạn – inbox hoặc gọi ngay để giữ hàng!\n\n"
+            f"{contact_text}")
+    return {
+        "facebook": f"{body}\n\n{tags}",
+        "tiktok": f"{opening} Ghé {store['name']} ngay! {tags}",
+        "zalo_title": f"{opening} – {store['name']}"[:100],
+        "zalo_description": (f"Ưu đãi khung {when} tại {store['name']}. " + " · ".join(contact))[:250],
+        "zalo_body": body,
+    }
+
+
 def generate_caption(cfg: dict, item: PostItem) -> dict:
     override = item.caption_override()
     if override:
         return manual_caption(override)
+    if not cfg.get("ai", {}).get("enabled"):
+        return template_caption(cfg, item)
+    try:
+        return ai_caption(cfg, item)
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! AI lỗi ({e}); dùng caption mẫu.")
+        return template_caption(cfg, item)
+
+
+def ai_caption(cfg: dict, item: PostItem) -> dict:
 
     media_type = mimetypes.guess_type(item.path.name)[0] or "image/jpeg"
     data = base64.standard_b64encode(item.path.read_bytes()).decode()

@@ -65,7 +65,8 @@ jobs:
       - name: Lưu lịch sử đã đăng
         if: always()
         run: |
-          git add autopost/state || true
+          [ -d autopost/state ] || exit 0
+          git add autopost/state
           if ! git diff --cached --quiet; then
             git config user.name "autopost-bot"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -61,6 +61,24 @@ stores:
         enabled: true
         prefix: ZALO_VK
 
+  un:
+    name: "Điện Máy Xanh Uy Nỗ"
+    address: "Thôn Đản Mỗ, Xã Đông Anh, TP Hà Nội (cạnh Lan Chi Mart Đông Anh)"
+    hotline: "0383 186 392"
+    hashtags: ["#DMXUyNo"]
+    platforms:
+      facebook:
+        enabled: true
+        page_match: ["uy no"]
+        page_id_env: FB_PAGE_ID_UN
+        token_env: FB_PAGE_TOKEN_UN
+      tiktok:
+        enabled: false
+        prefix: TIKTOK_UN
+      zalo:
+        enabled: false
+        prefix: ZALO_UN
+
 facebook:
   graph_version: v23.0
 

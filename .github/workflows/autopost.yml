@@ -2,9 +2,10 @@ name: Tự đăng bài khuyến mãi
 
 on:
   schedule:
-    # Mỗi 30 phút từ 07:00 đến 22:30 giờ Việt Nam (00:00-15:30 UTC).
+    # Mỗi 15 phút từ 07:00 đến 22:50 giờ Việt Nam (00:00-15:59 UTC).
+    # Chạy ở phút lẻ (05, 20, 35, 50) vì GitHub hay bỏ lượt chạy ở phút 00/30 (giờ cao điểm).
     # Bot tự tìm ảnh đã tới giờ trong anh/YYYYMMDD/, ảnh đã đăng sẽ không đăng lại.
-    - cron: "*/30 0-15 * * *"
+    - cron: "5,20,35,50 0-15 * * *"
   workflow_dispatch:
     inputs:
       dry_run:

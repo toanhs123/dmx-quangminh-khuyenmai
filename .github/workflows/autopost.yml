@@ -17,6 +17,10 @@ on:
       slot:
         description: "Khung giờ HHMM (vd 1800)"
         required: false
+      check:
+        description: "Chỉ kiểm tra khóa Facebook (không đăng)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write   # để commit autopost/state/posted.json
@@ -56,8 +60,10 @@ jobs:
           DRY_RUN: ${{ inputs.dry_run }}
           DATE: ${{ inputs.date }}
           SLOT: ${{ inputs.slot }}
+          CHECK: ${{ inputs.check }}
         run: |
           args=()
+          [ "$CHECK" = "true" ] && args+=(--check)
           [ "$DRY_RUN" = "true" ] && args+=(--dry-run)
           [ -n "$DATE" ] && args+=(--date "$DATE")
           [ -n "$SLOT" ] && args+=(--slot "$SLOT")

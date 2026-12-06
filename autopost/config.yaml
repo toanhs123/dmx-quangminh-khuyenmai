@@ -24,8 +24,8 @@ brand_hashtags: ["#DienMayXanh", "#KhuyenMai", "#GiaSoc"]
 stores:
   qm:
     name: "Điện Máy Xanh Quang Minh"
-    address: ""        # TODO: điền địa chỉ cửa hàng
-    hotline: ""        # TODO: điền hotline
+    address: "Đường Võ Văn Kiệt, Tổ 7, Xã Quang Minh, TP Hà Nội"
+    hotline: "0988 413 230 (Mr Toàn)"
     hashtags: ["#DMXQuangMinh"]
     platforms:
       facebook:
@@ -40,8 +40,8 @@ stores:
         prefix: ZALO_QM        # dùng ZALO_QM_REFRESH_TOKEN (+ ZALO_APP_ID/SECRET chung)
   vk:
     name: "Điện Máy Xanh Văn Khê"
-    address: ""
-    hotline: ""
+    address: "Thôn Khê Ngoại, Xã Mê Linh, TP Hà Nội"
+    hotline: "0353 618 989 (Ms Thùy)"
     hashtags: ["#DMXVanKhe"]
     platforms:
       facebook:

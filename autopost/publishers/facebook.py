@@ -27,19 +27,20 @@ def publish(cfg: dict, store_cfg: dict, item, caption: dict) -> dict:
 
 
 def check(cfg: dict, store_cfg: dict) -> str:
-    """Kiểm tra khóa Page (không đăng gì): tên Page, quyền, hạn dùng."""
+    """Kiểm tra khóa Page (không đăng gì): khóa thuộc Page nào, ID có khớp, quyền, hạn dùng."""
     page_id = env(store_cfg["page_id_env"])
     token = env(store_cfg["token_env"])
     mask(token)
     base = f"https://graph.facebook.com/{cfg['facebook']['graph_version']}"
-    page = requests.get(f"{base}/{page_id}", params={"fields": "name", "access_token": token}, timeout=30).json()
-    if "error" in page:
-        return f"LỖI: {page['error'].get('message')}"
+    me = requests.get(f"{base}/me", params={"fields": "id,name", "access_token": token}, timeout=30).json()
+    if "error" in me:
+        return f"KHÓA LỖI: {me['error'].get('message')}"
     info = requests.get(f"{base}/debug_token", params={"input_token": token, "access_token": token},
                         timeout=30).json().get("data", {})
     scopes = info.get("scopes", [])
     exp = info.get("expires_at", 0)
-    hạn = "không hết hạn" if not exp else f"hết hạn lúc {datetime.fromtimestamp(exp, timezone.utc):%Y-%m-%d %H:%M} UTC"
-    ok = "pages_manage_posts" in scopes
-    return (f"Page '{page.get('name')}' | {'CÓ' if ok else 'THIẾU'} quyền đăng bài | {hạn} | "
-            f"loại: {info.get('type')}")
+    han = "không hết hạn" if not exp else f"hết hạn {datetime.fromtimestamp(exp, timezone.utc):%Y-%m-%d %H:%M} UTC"
+    id_ok = me.get("id") == page_id.strip()
+    return (f"khóa thuộc '{me.get('name')}' (loại {info.get('type')}) | "
+            f"ID nhập {'KHỚP' if id_ok else 'KHÔNG KHỚP (ID nhập có ' + str(len(page_id.strip())) + ' ký tự)'} | "
+            f"{'CÓ' if 'pages_manage_posts' in scopes else 'THIẾU'} quyền đăng bài | {han}")

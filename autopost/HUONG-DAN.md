@@ -10,8 +10,10 @@
    anh/20261206/km-2000-vk-20261206.jpg   → 20:00 ngày 6/12, cửa hàng Văn Khê
    ```
    Ảnh đặt tên khác (vd `gv-1.jpg`) sẽ bị bỏ qua.
-3. **AI (Claude)** đọc ảnh rồi viết caption riêng cho Facebook, TikTok, Zalo. AI chỉ dùng
-   thông tin có trong ảnh, không tự bịa giá hay quà tặng.
+3. Viết caption cho Facebook, TikTok, Zalo:
+   - **Mặc định (miễn phí):** ghép caption theo mẫu: câu mở đầu theo khung giờ + địa chỉ, hotline, hashtag.
+   - **Tùy chọn AI (trả phí):** đặt `ai.enabled: true` trong `config.yaml` và thêm secret
+     `ANTHROPIC_API_KEY`; Claude sẽ đọc ảnh và viết caption nêu cụ thể sản phẩm, giá.
    *Muốn tự viết caption:* đặt file `.txt` cùng tên cạnh ảnh (vd `km-1800-qm-20261206.txt`).
 4. Đăng lên **Facebook Page** (ảnh + caption), **TikTok** (ảnh được ghép thành video dọc 8 giây)
    và **Zalo OA** (bài viết có ảnh bìa).
@@ -27,8 +29,9 @@ Vào GitHub repo → **Settings → Secrets and variables → Actions → New re
 rồi thêm các secret dưới đây. Nền tảng nào **chưa có secret thì bot tự bỏ qua**, nên bạn
 có thể bật dần từng nền tảng.
 
-### 1. AI viết caption: `ANTHROPIC_API_KEY`
-Tạo API key tại https://console.anthropic.com → API Keys. Mỗi caption tốn khoảng vài chục đồng.
+### 1. (Không bắt buộc) AI viết caption: `ANTHROPIC_API_KEY`
+Chỉ cần khi bật `ai.enabled: true`. Tạo API key tại https://console.anthropic.com → API Keys,
+nạp tiền ở mục Billing. Không có key thì bot dùng caption mẫu miễn phí.
 
 ### 2. Facebook Page: `FB_PAGE_ID_QM`, `FB_PAGE_TOKEN_QM` (và `_VK` cho Văn Khê)
 1. Tạo app tại https://developers.facebook.com (loại **Business**).

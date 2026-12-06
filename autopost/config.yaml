@@ -12,8 +12,12 @@ filename_pattern: '^km-(?P<hhmm>\d{4})-(?P<store>[a-z0-9]+)-(?P<date>\d{8})\.(?:
 # (GitHub Actions có thể chạy trễ 5-20 phút; ảnh quá hạn sẽ bị bỏ qua, không đăng bù).
 max_late_minutes: 120
 
-# AI viết caption
+# AI viết caption.
+#   enabled: false => MIỄN PHÍ: caption ghép theo mẫu (câu mở đầu theo khung giờ + thông tin cửa hàng).
+#   enabled: true  => Claude đọc ảnh và viết caption (cần secret ANTHROPIC_API_KEY, có tính phí).
+# Khi AI lỗi (hết tiền, sai khóa...) bot tự dùng caption mẫu, không bỏ lỡ bài.
 ai:
+  enabled: false
   model: claude-opus-5-5
   effort: medium
   # Nếu cạnh ảnh có file .txt cùng tên (vd km-1800-qm-20261206.txt) thì dùng nội dung đó làm caption, bỏ qua AI.

@@ -24,7 +24,18 @@ def main() -> int:
     ap.add_argument("--slot", help="Khung giờ HHMM; khi có --date/--slot sẽ bỏ qua giới hạn giờ")
     ap.add_argument("--store", help="Chỉ đăng cho cửa hàng này (vd qm)")
     ap.add_argument("--platform", choices=list(PUBLISHERS), help="Chỉ đăng lên nền tảng này")
+    ap.add_argument("--check", action="store_true", help="Chỉ kiểm tra khóa Facebook, không đăng")
     args = ap.parse_args()
+
+    if args.check:
+        from .publishers import facebook
+        cfg = load_config()
+        for code, store in cfg["stores"].items():
+            try:
+                print(f"[{code}] {facebook.check(cfg, store['platforms']['facebook'])}")
+            except MissingSecret as e:
+                print(f"[{code}] Chưa có secret {e}")
+        return 0
 
     cfg = load_config()
     now = datetime.now(ZoneInfo(cfg["timezone"]))

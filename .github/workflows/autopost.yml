@@ -1,0 +1,74 @@
+name: Tự đăng bài khuyến mãi
+
+on:
+  schedule:
+    # Mỗi 30 phút từ 07:00 đến 22:30 giờ Việt Nam (00:00-15:30 UTC).
+    # Bot tự tìm ảnh đã tới giờ trong anh/YYYYMMDD/, ảnh đã đăng sẽ không đăng lại.
+    - cron: "*/30 0-15 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Chỉ xem caption, không đăng"
+        type: boolean
+        default: true
+      date:
+        description: "Ngày YYYYMMDD (để trống = hôm nay, đúng giờ)"
+        required: false
+      slot:
+        description: "Khung giờ HHMM (vd 1800)"
+        required: false
+
+permissions:
+  contents: write   # để commit autopost/state/posted.json
+
+concurrency:
+  group: autopost
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: autopost/requirements.txt
+      - run: pip install -r autopost/requirements.txt
+      - name: Đăng bài
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GH_SECRETS_PAT: ${{ secrets.GH_SECRETS_PAT }}
+          FB_PAGE_ID_QM: ${{ secrets.FB_PAGE_ID_QM }}
+          FB_PAGE_TOKEN_QM: ${{ secrets.FB_PAGE_TOKEN_QM }}
+          FB_PAGE_ID_VK: ${{ secrets.FB_PAGE_ID_VK }}
+          FB_PAGE_TOKEN_VK: ${{ secrets.FB_PAGE_TOKEN_VK }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_QM_REFRESH_TOKEN: ${{ secrets.TIKTOK_QM_REFRESH_TOKEN }}
+          TIKTOK_VK_REFRESH_TOKEN: ${{ secrets.TIKTOK_VK_REFRESH_TOKEN }}
+          ZALO_APP_ID: ${{ secrets.ZALO_APP_ID }}
+          ZALO_APP_SECRET: ${{ secrets.ZALO_APP_SECRET }}
+          ZALO_QM_REFRESH_TOKEN: ${{ secrets.ZALO_QM_REFRESH_TOKEN }}
+          ZALO_VK_REFRESH_TOKEN: ${{ secrets.ZALO_VK_REFRESH_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          DATE: ${{ inputs.date }}
+          SLOT: ${{ inputs.slot }}
+        run: |
+          args=()
+          [ "$DRY_RUN" = "true" ] && args+=(--dry-run)
+          [ -n "$DATE" ] && args+=(--date "$DATE")
+          [ -n "$SLOT" ] && args+=(--slot "$SLOT")
+          python -m autopost "${args[@]}"
+      - name: Lưu lịch sử đã đăng
+        if: always()
+        run: |
+          git add autopost/state || true
+          if ! git diff --cached --quiet; then
+            git config user.name "autopost-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "autopost: cập nhật lịch sử đăng bài"
+            git pull --rebase && git push
+          fi

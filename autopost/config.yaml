@@ -1,0 +1,69 @@
+# Cấu hình bot tự đăng bài khuyến mãi.
+# Token/secret KHÔNG ghi ở đây: chỉ ghi TÊN biến môi trường (GitHub Secrets) chứa chúng.
+
+timezone: Asia/Ho_Chi_Minh
+
+# Thư mục ảnh theo ngày: anh/YYYYMMDD/km-HHMM-<mã cửa hàng>-YYYYMMDD.jpg
+# Ví dụ: anh/20261206/km-1800-qm-20261206.jpg  => đăng lúc 18:00 cho cửa hàng "qm"
+image_root: anh
+filename_pattern: '^km-(?P<hhmm>\d{4})-(?P<store>[a-z0-9]+)-(?P<date>\d{8})\.(?:jpe?g|png)$'
+
+# Bot chỉ đăng ảnh đã tới giờ và trễ không quá số phút này
+# (GitHub Actions có thể chạy trễ 5-20 phút; ảnh quá hạn sẽ bị bỏ qua, không đăng bù).
+max_late_minutes: 120
+
+# AI viết caption
+ai:
+  model: claude-opus-5-5
+  effort: medium
+  # Nếu cạnh ảnh có file .txt cùng tên (vd km-1800-qm-20261206.txt) thì dùng nội dung đó làm caption, bỏ qua AI.
+
+# Thông tin chung chèn vào cuối caption
+brand_hashtags: ["#DienMayXanh", "#KhuyenMai", "#GiaSoc"]
+
+stores:
+  qm:
+    name: "Điện Máy Xanh Quang Minh"
+    address: ""        # TODO: điền địa chỉ cửa hàng
+    hotline: ""        # TODO: điền hotline
+    hashtags: ["#DMXQuangMinh"]
+    platforms:
+      facebook:
+        enabled: true
+        page_id_env: FB_PAGE_ID_QM
+        token_env: FB_PAGE_TOKEN_QM
+      tiktok:
+        enabled: true
+        prefix: TIKTOK_QM      # dùng TIKTOK_QM_REFRESH_TOKEN (+ TIKTOK_CLIENT_KEY/SECRET chung)
+      zalo:
+        enabled: true
+        prefix: ZALO_QM        # dùng ZALO_QM_REFRESH_TOKEN (+ ZALO_APP_ID/SECRET chung)
+  vk:
+    name: "Điện Máy Xanh Văn Khê"
+    address: ""
+    hotline: ""
+    hashtags: ["#DMXVanKhe"]
+    platforms:
+      facebook:
+        enabled: true
+        page_id_env: FB_PAGE_ID_VK
+        token_env: FB_PAGE_TOKEN_VK
+      tiktok:
+        enabled: true
+        prefix: TIKTOK_VK
+      zalo:
+        enabled: true
+        prefix: ZALO_VK
+
+facebook:
+  graph_version: v23.0
+
+tiktok:
+  # Ảnh được ghép thành video dọc 1080x1920 rồi đăng (không cần xác minh tên miền).
+  video_seconds: 8
+  # TikTok chỉ cho đăng công khai khi app đã được duyệt (audit).
+  # Chưa duyệt => để SELF_ONLY. Đã duyệt => PUBLIC_TO_EVERYONE.
+  privacy_level: SELF_ONLY
+
+zalo:
+  author: "Điện Máy Xanh"

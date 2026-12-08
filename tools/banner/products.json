@@ -1,0 +1,82 @@
+{
+ "FX": {
+  "loai": "Máy giặt lồng ngang",
+  "dungtich": "11kg",
+  "model": "FX1411N5W",
+  "hang": "LG",
+  "gia": 10990000,
+  "giagoc": 14990000,
+  "anh": "lg_fx1411_a.png",
+  "ten": "Máy giặt LG AI DD Inverter 11 kg FX1411N5W"
+ },
+ "FV": {
+  "loai": "Máy giặt lồng ngang",
+  "dungtich": "10kg",
+  "model": "FV1410S4M1",
+  "hang": "LG",
+  "gia": 9990000,
+  "giagoc": 14190000,
+  "anh": "lg_fv1410c_a.png",
+  "ten": "Máy giặt LG AI DD Inverter 10 kg FV1410S4M1"
+ },
+ "PA": {
+  "loai": "Máy giặt lồng đứng",
+  "dungtich": "9kg",
+  "model": "NA-FJ90X1DV",
+  "hang": "Panasonic",
+  "gia": 7990000,
+  "giagoc": 9190000,
+  "anh": "pana_fj90c_a.png",
+  "ten": "Máy giặt Panasonic Inverter 9 kg NA-FJ90X1DV"
+ },
+ "HIT": {
+  "loai": "Tủ lạnh Side by Side",
+  "dungtich": "532 lít",
+  "model": "HRSN9563DDXVN",
+  "hang": "Hitachi",
+  "gia": 16440000,
+  "giagoc": 17900000,
+  "anh": "hitachi_532_a.png",
+  "ten": "Tủ lạnh Hitachi Inverter 532 lít HRSN9563DDXVN"
+ },
+ "TSB": {
+  "loai": "Tủ lạnh Side by Side",
+  "dungtich": "461 lít",
+  "model": "GR-RS601WE-PMV(06)-MG",
+  "hang": "Toshiba",
+  "gia": 12840000,
+  "giagoc": 13790000,
+  "anh": "tsb_461_a.png",
+  "ten": "Tủ lạnh Toshiba Inverter 461 lít GR-RS601WE-PMV(06)-MG"
+ },
+ "AQ": {
+  "loai": "Tủ lạnh Side by Side",
+  "dungtich": "569 lít",
+  "model": "AQR-S633XA(WSL)",
+  "hang": "Aqua",
+  "gia": 13440000,
+  "giagoc": 15290000,
+  "anh": "aqua_s633_a.png",
+  "ten": "Tủ lạnh Aqua Inverter 569 lít AQR-S633XA(WSL)"
+ },
+ "RS": {
+  "loai": "Tủ lạnh Side by Side",
+  "dungtich": "655 lít",
+  "model": "RS70F65Q3TSV",
+  "hang": "Samsung",
+  "gia": 17940000,
+  "giagoc": 22490000,
+  "anh": "ss_rs70_a.png",
+  "ten": "Tủ lạnh Samsung Inverter 655 lít RS70F65Q3TSV"
+ },
+ "LTB": {
+  "loai": "Tủ lạnh ngăn đá trên",
+  "dungtich": "335 lít",
+  "model": "LTB33BLG",
+  "hang": "LG",
+  "gia": 10940000,
+  "giagoc": 15390000,
+  "anh": "lg_ltb33_a.png",
+  "ten": "Tủ lạnh LG Inverter 335 lít LTB33BLG"
+ }
+}

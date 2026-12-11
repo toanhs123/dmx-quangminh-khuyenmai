@@ -78,5 +78,25 @@
   "giagoc": 15390000,
   "anh": "lg_ltb33_a.png",
   "ten": "Tủ lạnh LG Inverter 335 lít LTB33BLG"
+ },
+ "IP17": {
+  "loai": "Điện thoại iPhone",
+  "dungtich": "256GB",
+  "model": "iPhone 17 Pro Max",
+  "hang": "Apple",
+  "gia": 33990000,
+  "giagoc": 37990000,
+  "anh": "ip17_a.png",
+  "ten": "iPhone 17 Pro Max 256GB"
+ },
+ "A17": {
+  "loai": "Điện thoại Samsung",
+  "dungtich": "4GB/128GB",
+  "model": "Galaxy A17",
+  "hang": "Samsung",
+  "gia": 5000000,
+  "giagoc": 5690000,
+  "anh": "a17_a.png",
+  "ten": "Samsung Galaxy A17 4GB/128GB"
  }
 }

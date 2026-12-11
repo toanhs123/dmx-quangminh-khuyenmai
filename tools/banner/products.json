@@ -98,5 +98,125 @@
   "giagoc": 5690000,
   "anh": "a17_a.png",
   "ten": "Samsung Galaxy A17 4GB/128GB"
+ },
+ "A57": {
+  "loai": "Điện thoại Samsung",
+  "dungtich": "8GB/128GB",
+  "model": "Galaxy A57 5G",
+  "hang": "Samsung",
+  "gia": 12720000,
+  "giagoc": 13490000,
+  "anh": "a57_a.png",
+  "ten": "Samsung Galaxy A57 5G 8GB/128GB"
+ },
+ "RN17": {
+  "loai": "Điện thoại Xiaomi",
+  "dungtich": "4GB/128GB",
+  "model": "Redmi Note 17",
+  "hang": "Xiaomi",
+  "gia": 6550000,
+  "giagoc": 6990000,
+  "anh": "rn17_a.png",
+  "ten": "Xiaomi Redmi Note 17 4G 4GB/128GB"
+ },
+ "A27": {
+  "loai": "Điện thoại Samsung",
+  "dungtich": "6GB/128GB",
+  "model": "Galaxy A27",
+  "hang": "Samsung",
+  "gia": 8900000,
+  "giagoc": 9090000,
+  "anh": "a27_a.png",
+  "ten": "Samsung Galaxy A27 6GB/128GB"
+ },
+ "Y31D": {
+  "loai": "Điện thoại vivo",
+  "dungtich": "4GB/128GB",
+  "model": "Y31d",
+  "hang": "vivo",
+  "gia": 7030000,
+  "giagoc": 7990000,
+  "anh": "y31d_a.png",
+  "ten": "vivo Y31d 4GB/128GB"
+ },
+ "A6C": {
+  "loai": "Điện thoại OPPO",
+  "dungtich": "4GB/64GB",
+  "model": "A6c",
+  "hang": "OPPO",
+  "gia": 4970000,
+  "giagoc": 5690000,
+  "anh": "a6c_a.png",
+  "ten": "OPPO A6c 4GB/64GB"
+ },
+ "Y05": {
+  "loai": "Điện thoại vivo",
+  "dungtich": "4GB/64GB",
+  "model": "Y05",
+  "hang": "vivo",
+  "gia": 4890000,
+  "giagoc": 4990000,
+  "anh": "y05_a.png",
+  "ten": "vivo Y05 4GB/64GB"
+ },
+ "C71": {
+  "loai": "Điện thoại Xiaomi",
+  "dungtich": "4GB/64GB",
+  "model": "Poco C71",
+  "hang": "Xiaomi",
+  "gia": 3300000,
+  "giagoc": 4390000,
+  "anh": "c71_a.png",
+  "ten": "Xiaomi Poco C71 4GB/64GB"
+ },
+ "A07S": {
+  "loai": "Điện thoại Samsung",
+  "dungtich": "4GB/64GB",
+  "model": "Galaxy A07s",
+  "hang": "Samsung",
+  "gia": 3680000,
+  "giagoc": 4190000,
+  "anh": "a07s_a.png",
+  "ten": "Samsung Galaxy A07s 4GB/64GB"
+ },
+ "TSW12": {
+  "loai": "Máy giặt cửa trên",
+  "dungtich": "12kg",
+  "model": "AW-DUK1300KV(MK)",
+  "hang": "Toshiba",
+  "gia": 7038000,
+  "giagoc": 9320000,
+  "anh": "tsw12_a.png",
+  "ten": "Máy giặt Toshiba Inverter 12 kg AW-DUK1300KV(MK)"
+ },
+ "SSW10": {
+  "loai": "Máy giặt lồng ngang",
+  "dungtich": "10kg",
+  "model": "WW10DG6U34LESV",
+  "hang": "Samsung",
+  "gia": 7911000,
+  "giagoc": 11590000,
+  "anh": "ssw10_a.png",
+  "ten": "Máy giặt Samsung AI EcoBubble Inverter 10 kg WW10DG6U34LESV"
+ },
+ "HAI11": {
+  "loai": "Máy giặt cửa trên",
+  "dungtich": "11kg",
+  "model": "HWM110-B2698B",
+  "hang": "Haier",
+  "gia": 8091000,
+  "giagoc": 9790000,
+  "anh": "hai11_a.png",
+  "ten": "Máy giặt Haier IRIS Inverter 11 kg HWM110-B2698B"
+ },
+ "RT42": {
+  "loai": "Tủ lạnh 2 cánh",
+  "dungtich": "406 lít",
+  "model": "RT42CG6584B1SV",
+  "hang": "Samsung",
+  "gia": 12996000,
+  "giagoc": 16190000,
+  "anh": "rt42_a.png",
+  "ten": "Tủ lạnh Samsung Inverter 406 lít RT42CG6584B1SV"
  }
 }

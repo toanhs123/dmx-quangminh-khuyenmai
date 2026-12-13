@@ -318,5 +318,75 @@
   "giagoc": 23190000,
   "anh": "hai495_a.png",
   "ten": "Tủ lạnh Haier Inverter 495 lít Multi Door HM610AGBVNU1"
+ },
+ "HIT1054": {
+  "loai": "Máy giặt lồng ngang",
+  "hang": "Hitachi",
+  "model": "BD-1054HVOW",
+  "dungtich": "10.5kg",
+  "gia": 5841000,
+  "giagoc": 10990000,
+  "anh": "hit1054_a.png",
+  "ten": "Máy giặt Hitachi Inverter 10.5 kg BD-1054HVOW"
+ },
+ "SSWA40": {
+  "loai": "Máy giặt cửa trên",
+  "hang": "Samsung",
+  "model": "WA40F95E1CSV",
+  "dungtich": "9.5kg",
+  "gia": 6021000,
+  "giagoc": 7690000,
+  "anh": "sswa40_a.png",
+  "ten": "Máy giặt Samsung Inverter 9.5 kg WA40F95E1CSV"
+ },
+ "TST21": {
+  "loai": "Máy giặt lồng ngang",
+  "hang": "Toshiba",
+  "model": "TW-T21BU105UWV(MG)",
+  "dungtich": "9.5kg",
+  "gia": 7236000,
+  "giagoc": 8340000,
+  "anh": "tst21_a.png",
+  "ten": "Máy giặt Toshiba Inverter 9.5 kg TW-T21BU105UWV(MG)"
+ },
+ "SHW9": {
+  "loai": "Máy giặt cửa trên",
+  "hang": "Sharp",
+  "model": "ES-TN91EN-DG",
+  "dungtich": "9kg",
+  "gia": 4311000,
+  "giagoc": 5390000,
+  "anh": "shw9_a.png",
+  "ten": "Máy giặt Sharp 9 kg ES-TN91EN-DG"
+ },
+ "HIS8": {
+  "loai": "Máy giặt cửa trên",
+  "hang": "Hisense",
+  "model": "WTZQ8012UT",
+  "dungtich": "8kg",
+  "gia": 3465000,
+  "giagoc": 3990000,
+  "anh": "his8_a.png",
+  "ten": "Máy giặt Hisense 8 kg WTZQ8012UT"
+ },
+ "ELX1124": {
+  "loai": "Máy giặt lồng ngang",
+  "hang": "Electrolux",
+  "model": "EWF1124D3EC",
+  "dungtich": "11kg",
+  "gia": 11241000,
+  "giagoc": 14290000,
+  "anh": "elx1124_a.png",
+  "ten": "Máy giặt Electrolux UltimateCare 300 Inverter 11 kg EWF1124D3EC"
+ },
+ "PANA22": {
+  "loai": "Máy giặt lồng ngang",
+  "hang": "Panasonic",
+  "model": "NA-22VDG1BVT",
+  "dungtich": "11kg",
+  "gia": 12090000,
+  "giagoc": 14090000,
+  "anh": "pana22_a.png",
+  "ten": "Máy giặt Panasonic Inverter 11 kg NA-22VDG1BVT"
  }
 }

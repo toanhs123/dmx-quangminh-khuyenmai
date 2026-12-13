@@ -388,5 +388,105 @@
   "giagoc": 14090000,
   "anh": "pana22_a.png",
   "ten": "Máy giặt Panasonic Inverter 11 kg NA-22VDG1BVT"
+ },
+ "DK25": {
+  "loai": "Điều hòa",
+  "hang": "Daikin",
+  "model": "ATKB25YVMV",
+  "dungtich": "1 HP",
+  "gia": 9981000,
+  "giagoc": 11090000,
+  "anh": "dk25_a.png",
+  "ten": "Điều hòa Daikin Inverter 1 HP ATKB25YVMV"
+ },
+ "PA9": {
+  "loai": "Điều hòa",
+  "hang": "Panasonic",
+  "model": "CU/CS-PU9AKH-8",
+  "dungtich": "1 HP",
+  "gia": 11691000,
+  "giagoc": 12990000,
+  "anh": "pa9_a.png",
+  "ten": "Điều hòa Panasonic Inverter 1 HP CU/CS-PU9AKH-8"
+ },
+ "SSAC9": {
+  "loai": "Điều hòa",
+  "hang": "Samsung",
+  "model": "AR40H09D0ATNSV",
+  "dungtich": "1 HP",
+  "gia": 7281000,
+  "giagoc": 9190000,
+  "anh": "ssac9_a.png",
+  "ten": "Điều hòa Samsung Inverter 1 HP AR40H09D0ATNSV"
+ },
+ "LG13": {
+  "loai": "Điều hòa",
+  "hang": "LG",
+  "model": "V13WIN1",
+  "dungtich": "1.5 HP",
+  "gia": 11421000,
+  "giagoc": 12690000,
+  "anh": "lg13_a.png",
+  "ten": "Điều hòa LG Inverter 1.5 HP V13WIN1"
+ },
+ "SSAC12": {
+  "loai": "Điều hòa",
+  "hang": "Samsung",
+  "model": "AR40H12D0ATNSV",
+  "dungtich": "1.5 HP",
+  "gia": 8721000,
+  "giagoc": 10790000,
+  "anh": "ssac9_a.png",
+  "ten": "Điều hòa Samsung Inverter 1.5 HP AR40H12D0ATNSV"
+ },
+ "PA12": {
+  "loai": "Điều hòa",
+  "hang": "Panasonic",
+  "model": "CU/CS-PU12AKH-8",
+  "dungtich": "1.5 HP",
+  "gia": 13851000,
+  "giagoc": 15390000,
+  "anh": "pa9_a.png",
+  "ten": "Điều hòa Panasonic Inverter 1.5 HP CU/CS-PU12AKH-8"
+ },
+ "DK35": {
+  "loai": "Điều hòa",
+  "hang": "Daikin",
+  "model": "ATKB35YVMV",
+  "dungtich": "1.5 HP",
+  "gia": 12501000,
+  "giagoc": 13890000,
+  "anh": "dk25_a.png",
+  "ten": "Điều hòa Daikin Inverter 1.5 HP ATKB35YVMV"
+ },
+ "LG09": {
+  "loai": "Điều hòa",
+  "hang": "LG",
+  "model": "IEC09M2",
+  "dungtich": "1 HP",
+  "gia": 9621000,
+  "giagoc": 11590000,
+  "anh": "lg09_a.png",
+  "ten": "Điều hòa LG Inverter 1 HP IEC09M2"
+ },
+ "AQAC10": {
+  "loai": "Điều hòa",
+  "hang": "Aqua",
+  "model": "AQA-RV10QA5",
+  "dungtich": "1 HP",
+  "gia": 8541000,
+  "giagoc": 9690000,
+  "anh": "aqac10_a.png",
+  "ten": "Điều hòa Aqua Inverter 1 HP AQA-RV10QA5"
+ },
+ "LG12": {
+  "loai": "Điều hòa",
+  "hang": "LG",
+  "model": "IEC12M2",
+  "dungtich": "1.5 HP",
+  "gia": 11421000,
+  "giagoc": 14190000,
+  "anh": "lg09_a.png",
+  "ten": "Điều hòa LG Inverter 1.5 HP IEC12M2"
  }
 }

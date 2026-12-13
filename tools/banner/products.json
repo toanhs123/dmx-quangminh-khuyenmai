@@ -218,5 +218,25 @@
   "giagoc": 16190000,
   "anh": "rt42_a.png",
   "ten": "Tủ lạnh Samsung Inverter 406 lít RT42CG6584B1SV"
+ },
+ "IP17B": {
+  "loai": "Điện thoại iPhone",
+  "hang": "Apple",
+  "model": "iPhone 17",
+  "dungtich": "256GB",
+  "gia": 28990000,
+  "giagoc": 28990000,
+  "anh": "ip17b_a.png",
+  "ten": "iPhone 17 256GB"
+ },
+ "A08": {
+  "loai": "Điện thoại Samsung",
+  "hang": "Samsung",
+  "model": "Galaxy A08",
+  "dungtich": "4GB/64GB",
+  "gia": 4690000,
+  "giagoc": 4790000,
+  "anh": "a08_a.png",
+  "ten": "Samsung Galaxy A08 4GB/64GB"
  }
 }

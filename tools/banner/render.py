@@ -31,7 +31,7 @@ def build(theme,items,st):
     h+=f'<div class="ttl" style="left:{c-260}px;top:160px"><div class="l1">{l1x}</div><div class="l2"><b>{cap}</b> {BR[k]} {model}</div></div>'
     h+=f'<div class="sh" style="left:{c-190}px;width:380px;top:822px"></div>'
     h+=f'<div style="position:absolute;left:{c-230}px;width:460px;top:290px;height:555px;display:flex;justify-content:center;align-items:flex-end"><img class="pr" style="position:static;height:{530 if l1.startswith('Tủ') else 455}px;width:auto;max-width:470px;max-height:none" src="data:image/png;base64,{img(f)}"></div>'
-    h+=f'<div class="pill" style="left:{c-235}px"><div class="o">{vnd(o)}đ</div><div class="p">{vnd(s)}đ</div></div>'
+    h+=f'<div class="pill" style="left:{c-235}px">{f'<div class="o">{vnd(o)}đ</div>' if o>s else ''}<div class="p">{vnd(s)}đ</div></div>'
   h+=f'<div class="foot"><div class="ad"><em>📍 {sn}</em><br>{sa}</div><div class="ph"><small>GỌI / ZALO</small>{sp}</div></div>'
   return h
 async def main():

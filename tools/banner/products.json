@@ -94,7 +94,7 @@
   "dungtich": "4GB/128GB",
   "model": "Galaxy A17",
   "hang": "Samsung",
-  "gia": 5000000,
+  "gia": 5120000,
   "giagoc": 5690000,
   "anh": "a17_a.png",
   "ten": "Samsung Galaxy A17 4GB/128GB"
@@ -114,7 +114,7 @@
   "dungtich": "4GB/128GB",
   "model": "Redmi Note 17",
   "hang": "Xiaomi",
-  "gia": 6550000,
+  "gia": 6690000,
   "giagoc": 6990000,
   "anh": "rn17_a.png",
   "ten": "Xiaomi Redmi Note 17 4G 4GB/128GB"
@@ -134,7 +134,7 @@
   "dungtich": "4GB/128GB",
   "model": "Y31d",
   "hang": "vivo",
-  "gia": 7030000,
+  "gia": 7190000,
   "giagoc": 7990000,
   "anh": "y31d_a.png",
   "ten": "vivo Y31d 4GB/128GB"
@@ -144,7 +144,7 @@
   "dungtich": "4GB/64GB",
   "model": "A6c",
   "hang": "OPPO",
-  "gia": 4970000,
+  "gia": 5090000,
   "giagoc": 5690000,
   "anh": "a6c_a.png",
   "ten": "OPPO A6c 4GB/64GB"
@@ -154,7 +154,7 @@
   "dungtich": "4GB/64GB",
   "model": "Y05",
   "hang": "vivo",
-  "gia": 4890000,
+  "gia": 4990000,
   "giagoc": 4990000,
   "anh": "y05_a.png",
   "ten": "vivo Y05 4GB/64GB"
@@ -164,7 +164,7 @@
   "dungtich": "4GB/64GB",
   "model": "Poco C71",
   "hang": "Xiaomi",
-  "gia": 3300000,
+  "gia": 3290000,
   "giagoc": 4390000,
   "anh": "c71_a.png",
   "ten": "Xiaomi Poco C71 4GB/64GB"
@@ -174,7 +174,7 @@
   "dungtich": "4GB/64GB",
   "model": "Galaxy A07s",
   "hang": "Samsung",
-  "gia": 3680000,
+  "gia": 3770000,
   "giagoc": 4190000,
   "anh": "a07s_a.png",
   "ten": "Samsung Galaxy A07s 4GB/64GB"
@@ -234,7 +234,7 @@
   "hang": "Samsung",
   "model": "Galaxy A08",
   "dungtich": "4GB/64GB",
-  "gia": 4690000,
+  "gia": 4790000,
   "giagoc": 4790000,
   "anh": "a08_a.png",
   "ten": "Samsung Galaxy A08 4GB/64GB"

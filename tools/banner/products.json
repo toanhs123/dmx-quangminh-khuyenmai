@@ -488,5 +488,105 @@
   "giagoc": 14190000,
   "anh": "lg09_a.png",
   "ten": "Điều hòa LG Inverter 1.5 HP IEC12M2"
+ },
+ "D20": {
+  "loai": "Robot hút bụi lau nhà",
+  "hang": "Dreame",
+  "model": "D20 Ultra",
+  "dungtich": "Giặt - Sấy 45°C",
+  "gia": 8990000,
+  "giagoc": 15663000,
+  "anh": "d20_a.png",
+  "ten": "Robot hút bụi lau nhà Dreame D20 Ultra"
+ },
+ "T30P": {
+  "loai": "Robot hút bụi lau nhà",
+  "hang": "Ecovacs",
+  "model": "T30C Prime Omni",
+  "dungtich": "Giặt - Sấy giẻ",
+  "gia": 9990000,
+  "giagoc": 15980000,
+  "anh": "t30p_a.png",
+  "ten": "Robot hút bụi lau nhà Ecovacs T30C Prime Omni Đen"
+ },
+ "QRSP": {
+  "loai": "Robot hút bụi lau nhà",
+  "hang": "Roborock",
+  "model": "QRevo S Pro",
+  "dungtich": "Giặt 75°C - Sấy 45°C",
+  "gia": 10990000,
+  "giagoc": 13990000,
+  "anh": "qrsp_a.png",
+  "ten": "Robot hút bụi lau nhà Roborock QRevo S Pro - Đen"
+ },
+ "X5EU": {
+  "loai": "Robot hút bụi lau nhà",
+  "hang": "Xiaomi",
+  "model": "Vacuum 5 EU",
+  "dungtich": "Giặt 80°C - Sấy",
+  "gia": 13990000,
+  "giagoc": 20190000,
+  "anh": "x5eu_a.png",
+  "ten": "Robot hút bụi lau nhà Xiaomi 5 EU"
+ },
+ "X6": {
+  "loai": "Robot hút bụi lau nhà",
+  "hang": "Xiaomi",
+  "model": "Vacuum 6",
+  "dungtich": "Giặt 85°C - Sấy 50°C",
+  "gia": 13990000,
+  "giagoc": 22990000,
+  "anh": "x6_a.png",
+  "ten": "Robot hút bụi lau nhà Xiaomi 6"
+ },
+ "T80": {
+  "loai": "Robot hút bụi lau nhà",
+  "hang": "Ecovacs",
+  "model": "T80 Max Omni",
+  "dungtich": "Giặt 100°C - Sấy 45°C",
+  "gia": 15990000,
+  "giagoc": 18591000,
+  "anh": "t80_a.png",
+  "ten": "Robot hút bụi lau nhà Ecovacs T80 Max Omni Đen"
+ },
+ "X5P": {
+  "loai": "Robot hút bụi lau nhà",
+  "hang": "Xiaomi",
+  "model": "Vacuum 5 Pro EU",
+  "dungtich": "Giặt 80°C - Sấy",
+  "gia": 16990000,
+  "giagoc": 23690000,
+  "anh": "x5p_a.png",
+  "ten": "Robot hút bụi lau nhà Xiaomi 5 Pro EU"
+ },
+ "QE2": {
+  "loai": "Robot hút bụi lau nhà",
+  "hang": "Roborock",
+  "model": "Qrevo Edge 2",
+  "dungtich": "Giặt 80°C - Sấy 55°C",
+  "gia": 17990000,
+  "giagoc": 24990000,
+  "anh": "qe2_a.png",
+  "ten": "Robot hút bụi lau nhà Roborock Qrevo Edge 2 - Đen"
+ },
+ "T90": {
+  "loai": "Robot hút bụi lau nhà",
+  "hang": "Ecovacs",
+  "model": "Deebot T90 Pro Omni",
+  "dungtich": "Giặt 40-75°C - Sấy 45°C",
+  "gia": 17990000,
+  "giagoc": 28900000,
+  "anh": "t90_a.png",
+  "ten": "Robot hút bụi lau nhà Ecovacs Deebot T90 PRO OMNI - Đen"
+ },
+ "T30W": {
+  "loai": "Robot hút bụi lau nhà",
+  "hang": "Ecovacs",
+  "model": "Deebot T30C",
+  "dungtich": "Giặt 75°C - Sấy 45°C",
+  "gia": 12730000,
+  "giagoc": 20520000,
+  "anh": "t30w_a.png",
+  "ten": "Robot hút bụi lau nhà Ecovacs Deebot T30C - Trắng"
  }
 }

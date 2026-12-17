@@ -588,5 +588,35 @@
   "giagoc": 20520000,
   "anh": "t30w_a.png",
   "ten": "Robot hút bụi lau nhà Ecovacs Deebot T30C - Trắng"
+ },
+ "QE2W": {
+  "loai": "Robot hút bụi lau nhà",
+  "hang": "Roborock",
+  "model": "Qrevo Edge 2 Trắng",
+  "dungtich": "Giặt 80°C - Sấy 55°C",
+  "gia": 17990000,
+  "giagoc": 24990000,
+  "anh": "qe2w_a.png",
+  "ten": "Robot hút bụi lau nhà Roborock Qrevo Edge 2 - Trắng"
+ },
+ "T30G2": {
+  "loai": "Robot hút bụi lau nhà",
+  "hang": "Ecovacs",
+  "model": "T30C Gen 2 Trắng",
+  "dungtich": "Giặt 75°C - Sấy 45°C",
+  "gia": 12990000,
+  "giagoc": 20100000,
+  "anh": "t30g2_a.png",
+  "ten": "Robot hút bụi lau nhà Ecovacs T30C Gen 2 Trắng"
+ },
+ "D20B": {
+  "loai": "Robot hút bụi lau nhà",
+  "hang": "Dreame",
+  "model": "D20 Ultra Đen",
+  "dungtich": "Giặt - Sấy 45°C",
+  "gia": 8990000,
+  "giagoc": 15663000,
+  "anh": "d20b_a.png",
+  "ten": "Robot hút bụi lau nhà Dreame D20 Ultra Đen"
  }
 }

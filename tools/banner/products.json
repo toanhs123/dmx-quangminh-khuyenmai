@@ -648,5 +648,105 @@
   "giagoc": 9690000,
   "anh": "ss125_a.png",
   "ten": "Máy giặt Samsung Ecobubble Inverter 12.5 kg WA40F12E4CSV"
+ },
+ "SU13": {
+  "loai": "Máy sưởi hồng ngoại",
+  "hang": "Sunhouse",
+  "model": "SHD7013",
+  "dungtich": "5-15m²",
+  "gia": 410000,
+  "giagoc": 600000,
+  "anh": "su13_a.png",
+  "ten": "Máy sưởi hồng ngoại Sunhouse SHD7013"
+ },
+ "SU16": {
+  "loai": "Quạt sưởi halogen",
+  "hang": "Sunhouse",
+  "model": "SHD7016",
+  "dungtich": "5-20m²",
+  "gia": 690000,
+  "giagoc": 770000,
+  "anh": "su16_a.png",
+  "ten": "Quạt sưởi halogen Sunhouse SHD7016"
+ },
+ "SU22": {
+  "loai": "Quạt sưởi hồng ngoại",
+  "hang": "Sunhouse",
+  "model": "SHD7022",
+  "dungtich": "5-20m²",
+  "gia": 750000,
+  "giagoc": 840000,
+  "anh": "su22_a.png",
+  "ten": "Quạt sưởi hồng ngoại Sunhouse SHD7022"
+ },
+ "RAP20": {
+  "loai": "Quạt sưởi gốm",
+  "hang": "Rapido",
+  "model": "RCH-2000SDB",
+  "dungtich": "15-20m²",
+  "gia": 890000,
+  "giagoc": 1570000,
+  "anh": "rap20_a.png",
+  "ten": "Quạt sưởi gốm Rapido RCH-2000SDB"
+ },
+ "SU60": {
+  "loai": "Quạt sưởi gốm",
+  "hang": "Sunhouse",
+  "model": "SHD7060W",
+  "dungtich": "10-15m²",
+  "gia": 890000,
+  "giagoc": 1490000,
+  "anh": "su60_a.png",
+  "ten": "Quạt sưởi gốm Sunhouse SHD7060W"
+ },
+ "KG8G": {
+  "loai": "Quạt sưởi gốm",
+  "hang": "Kangaroo",
+  "model": "KGFH8G",
+  "dungtich": "18-22m²",
+  "gia": 1190000,
+  "giagoc": 1490000,
+  "anh": "kg8g_a.png",
+  "ten": "Quạt sưởi gốm Kangaroo KGFH8G"
+ },
+ "KG06": {
+  "loai": "Quạt sưởi gốm",
+  "hang": "Kangaroo",
+  "model": "KGAH06G",
+  "dungtich": "10-20m²",
+  "gia": 1390000,
+  "giagoc": 1950000,
+  "anh": "kg06_a.png",
+  "ten": "Quạt sưởi gốm Kangaroo KGAH06G"
+ },
+ "SU61": {
+  "loai": "Quạt sưởi gốm",
+  "hang": "Sunhouse",
+  "model": "SHD7061",
+  "dungtich": "15-20m²",
+  "gia": 1450000,
+  "giagoc": 1990000,
+  "anh": "su61_a.png",
+  "ten": "Quạt sưởi gốm Sunhouse SHD7061"
+ },
+ "NG66": {
+  "loai": "Quạt sưởi gốm",
+  "hang": "Nagakawa",
+  "model": "NEH8366",
+  "dungtich": "15-25m²",
+  "gia": 1790000,
+  "giagoc": 2500000,
+  "anh": "ng66_a.png",
+  "ten": "Quạt sưởi gốm Nagakawa NEH8366"
+ },
+ "SU84": {
+  "loai": "Máy sưởi dầu 13 lá",
+  "hang": "Sunhouse",
+  "model": "SHD7084",
+  "dungtich": "15-30m²",
+  "gia": 2190000,
+  "giagoc": 2700000,
+  "anh": "su84_a.png",
+  "ten": "Máy sưởi dầu Sunhouse SHD7084"
  }
 }

@@ -34,7 +34,7 @@
   "dungtich": "532 lít",
   "model": "HRSN9563DDXVN",
   "hang": "Hitachi",
-  "gia": 16440000,
+  "gia": 15618000,
   "giagoc": 17900000,
   "anh": "hitachi_532_a.png",
   "ten": "Tủ lạnh Hitachi Inverter 532 lít HRSN9563DDXVN"
@@ -244,7 +244,7 @@
   "hang": "Samsung",
   "model": "RT22M4032BU",
   "dungtich": "236 lít",
-  "gia": 7480000,
+  "gia": 7106000,
   "giagoc": 8810000,
   "anh": "rt22_a.png",
   "ten": "Tủ lạnh Samsung Inverter 236 lít RT22M4032BU/SV"
@@ -294,7 +294,7 @@
   "hang": "Toshiba",
   "model": "GR-RS910WI-PMV(06)-MG",
   "dungtich": "711 lít",
-  "gia": 20310000,
+  "gia": 19294000,
   "giagoc": 23510000,
   "anh": "ts711_a.png",
   "ten": "Tủ lạnh Toshiba Inverter 711 lít Side By Side GR-RS910WI-PMV(06)-MG"
@@ -748,5 +748,125 @@
   "giagoc": 2700000,
   "anh": "su84_a.png",
   "ten": "Máy sưởi dầu Sunhouse SHD7084"
+ },
+ "KGCD": {
+  "loai": "Tủ sấy quần áo",
+  "hang": "Kangaroo",
+  "model": "KGCD15G",
+  "dungtich": "20 kg",
+  "gia": 1190000,
+  "giagoc": 1890000,
+  "anh": "kgcd_a.png",
+  "ten": "Tủ sấy quần áo Kangaroo 20 kg KGCD15G"
+ },
+ "RCD": {
+  "loai": "Tủ sấy quần áo",
+  "hang": "Rapido",
+  "model": "RCD-15B90",
+  "dungtich": "20 kg",
+  "gia": 990000,
+  "giagoc": 1590000,
+  "anh": "rcd_a.png",
+  "ten": "Tủ sấy quần áo Rapido 20 kg RCD-15B90"
+ },
+ "SH2700": {
+  "loai": "Tủ sấy quần áo",
+  "hang": "Sunhouse",
+  "model": "SHD2700DMX",
+  "dungtich": "15 kg",
+  "gia": 1190000,
+  "giagoc": 2190000,
+  "anh": "sh2700_a.png",
+  "ten": "Tủ sấy quần áo Sunhouse 15 kg SHD2700DMX"
+ },
+ "KG310": {
+  "loai": "Tủ sấy quần áo",
+  "hang": "Kangaroo",
+  "model": "KG310",
+  "dungtich": "15 kg",
+  "gia": 1380000,
+  "giagoc": 2735000,
+  "anh": "kg310_a.png",
+  "ten": "Tủ sấy quần áo Kangaroo 15 kg KG310"
+ },
+ "KG307": {
+  "loai": "Tủ sấy quần áo",
+  "hang": "Kangaroo",
+  "model": "KG307N",
+  "dungtich": "15 kg",
+  "gia": 1290000,
+  "giagoc": 2520000,
+  "anh": "kg307_a.png",
+  "ten": "Tủ sấy quần áo Kangaroo 15 kg KG307N"
+ },
+ "SH2702": {
+  "loai": "Tủ sấy quần áo",
+  "hang": "Sunhouse",
+  "model": "SHD2702",
+  "dungtich": "10 kg",
+  "gia": 990000,
+  "giagoc": 1950000,
+  "anh": "sh2702_a.png",
+  "ten": "Tủ sấy quần áo Sunhouse 10 kg SHD2702"
+ },
+ "CAS72": {
+  "loai": "Máy sấy quần áo",
+  "hang": "Casper",
+  "model": "TD-72VWD",
+  "dungtich": "7.2 kg",
+  "gia": 4990000,
+  "giagoc": 6390000,
+  "anh": "cas72_a.png",
+  "ten": "Máy sấy thông hơi Casper 7.2 kg TD-72VWD"
+ },
+ "CAS9": {
+  "loai": "Máy sấy quần áo",
+  "hang": "Casper",
+  "model": "TD-E9VG1",
+  "dungtich": "9 kg",
+  "gia": 6290000,
+  "giagoc": 7990000,
+  "anh": "cas9_a.png",
+  "ten": "Máy sấy thông hơi Casper 9 kg TD-E9VG1"
+ },
+ "HIS8D": {
+  "loai": "Máy sấy quần áo",
+  "hang": "Hisense",
+  "model": "DH80N1T",
+  "dungtich": "8 kg",
+  "gia": 10990000,
+  "giagoc": 12990000,
+  "anh": "his8d_a.png",
+  "ten": "Máy sấy bơm nhiệt Hisense 8 kg DH80N1T"
+ },
+ "KGDH16": {
+  "loai": "Máy hút ẩm",
+  "hang": "Kangaroo",
+  "model": "KGDH16",
+  "dungtich": "16 lít/ngày",
+  "gia": 3990000,
+  "giagoc": 5410000,
+  "anh": "kgdh16_a.png",
+  "ten": "Máy hút ẩm Kangaroo KGDH16"
+ },
+ "RT38": {
+  "loai": "Tủ lạnh",
+  "hang": "Samsung",
+  "model": "RT38CG6584B1SV",
+  "dungtich": "382 lít",
+  "gia": 12440000,
+  "giagoc": 14690000,
+  "anh": "rt38_a.png",
+  "ten": "Tủ lạnh Samsung Inverter 382 lít RT38CG6584B1SV"
+ },
+ "SS17": {
+  "loai": "Máy giặt",
+  "hang": "Samsung",
+  "model": "WA40F17E7CSV",
+  "dungtich": "17 kg",
+  "gia": 11390000,
+  "giagoc": 12990000,
+  "anh": "ss17_a.png",
+  "ten": "Máy giặt Samsung Ecobubble Inverter 17 kg WA40F17E7CSV"
  }
 }

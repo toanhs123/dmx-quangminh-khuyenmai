@@ -274,7 +274,7 @@
   "hang": "Funiki",
   "model": "HR M8415SB",
   "dungtich": "415 lít",
-  "gia": 13040000,
+  "gia": 12388000,
   "giagoc": 13990000,
   "anh": "fun415_a.png",
   "ten": "Tủ lạnh Funiki Inverter 415 lít Multi Door HR M8415SB"
@@ -868,5 +868,45 @@
   "giagoc": 12990000,
   "anh": "ss17_a.png",
   "ten": "Máy giặt Samsung Ecobubble Inverter 17 kg WA40F17E7CSV"
+ },
+ "BEAR": {
+  "loai": "Quạt sưởi gốm",
+  "hang": "Bear",
+  "model": "SH-4H20Z",
+  "dungtich": "2000W",
+  "gia": 1090000,
+  "giagoc": 2050000,
+  "anh": "bear_a.png",
+  "ten": "Quạt sưởi gốm Bear SH-4H20Z"
+ },
+ "FUN503": {
+  "loai": "Tủ lạnh Multi Door",
+  "hang": "Funiki",
+  "model": "HR M8503TB",
+  "dungtich": "503 lít",
+  "gia": 15152000,
+  "giagoc": 17190000,
+  "anh": "fun503_a.png",
+  "ten": "Tủ lạnh Funiki Inverter 503 lít Multi Door HR M8503TB"
+ },
+ "TS606": {
+  "loai": "Tủ lạnh Multi Door",
+  "hang": "Toshiba",
+  "model": "GR-RF606WI-PMV(60)-AG",
+  "dungtich": "471 lít",
+  "gia": 16640000,
+  "giagoc": 17490000,
+  "anh": "ts606_a.png",
+  "ten": "Tủ lạnh Toshiba Inverter 471 lít Multi Door GR-RF606WI-PMV(60)-AG"
+ },
+ "PANA550": {
+  "loai": "Tủ lạnh Multi Door",
+  "hang": "Panasonic",
+  "model": "NR-DZ601VGKV",
+  "dungtich": "550 lít",
+  "gia": 24950000,
+  "giagoc": 26500000,
+  "anh": "pana550_a.png",
+  "ten": "Tủ lạnh Panasonic Inverter 550 lít Multi Door NR-DZ601VGKV"
  }
 }

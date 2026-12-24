@@ -572,8 +572,8 @@
  "T90": {
   "loai": "Robot hút bụi lau nhà",
   "hang": "Ecovacs",
-  "model": "Deebot T90 Pro Omni",
-  "dungtich": "Giặt 40-75°C - Sấy 45°C",
+  "model": "T90 Pro Omni",
+  "dungtich": "Giặt 75°C - Sấy 45°C",
   "gia": 12990000,
   "giagoc": 28900000,
   "anh": "t90_a.png",

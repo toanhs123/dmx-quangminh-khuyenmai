@@ -908,5 +908,205 @@
   "giagoc": 26500000,
   "anh": "pana550_a.png",
   "ten": "Tủ lạnh Panasonic Inverter 550 lít Multi Door NR-DZ601VGKV"
+ },
+ "BNL_VIT20": {
+  "loai": "Bình nóng lạnh",
+  "hang": "Ariston",
+  "model": "VITALY 20 SLIM 2.5 FE",
+  "dungtich": "20 lít",
+  "gia": 2390000,
+  "giagoc": 2390000,
+  "anh": "bnl_vit20_a.png",
+  "ten": "Bình nóng lạnh gián tiếp Ariston 20 lít VITALY 20 SLIM 2.5 FE"
+ },
+ "BNL_RNA20SL": {
+  "loai": "Bình nóng lạnh",
+  "hang": "Rossi",
+  "model": "Nova RNA20SL",
+  "dungtich": "20 lít",
+  "gia": 2390000,
+  "giagoc": 3390000,
+  "anh": "bnl_rna20sl_a.png",
+  "ten": "Bình nóng lạnh gián tiếp Rossi Nova 20 lít RNA20SL"
+ },
+ "BNL_RNA20SQ": {
+  "loai": "Bình nóng lạnh",
+  "hang": "Rossi",
+  "model": "Nova RNA20SQ",
+  "dungtich": "20 lít",
+  "gia": 2290000,
+  "giagoc": 3270000,
+  "anh": "bnl_rna20sq_a.png",
+  "ten": "Bình nóng lạnh gián tiếp Rossi Nova 20 lít RNA20SQ"
+ },
+ "BNL_LIV20": {
+  "loai": "Bình nóng lạnh",
+  "hang": "Livotec",
+  "model": "LWH-I20X26",
+  "dungtich": "20 lít",
+  "gia": 2290000,
+  "giagoc": 3390000,
+  "anh": "bnl_liv20_a.png",
+  "ten": "Bình nóng lạnh gián tiếp Livotec 20 lít LWH-I20X26"
+ },
+ "BNL_AQ20": {
+  "loai": "Bình nóng lạnh",
+  "hang": "Aqua",
+  "model": "AES20H-SLM2",
+  "dungtich": "20 lít",
+  "gia": 3990000,
+  "giagoc": 3990000,
+  "anh": "bnl_aq20_a.png",
+  "ten": "Bình nóng lạnh gián tiếp Aqua 20 lít AES20H-SLM2"
+ },
+ "BNL_FER20": {
+  "loai": "Bình nóng lạnh",
+  "hang": "Ferroli",
+  "model": "MIDO-DE 20L",
+  "dungtich": "20 lít",
+  "gia": 3090000,
+  "giagoc": 3390000,
+  "anh": "bnl_fer20_a.png",
+  "ten": "Bình nóng lạnh gián tiếp Ferroli 20 lít MIDO-DE"
+ },
+ "BNL_FER30": {
+  "loai": "Bình nóng lạnh",
+  "hang": "Ferroli",
+  "model": "MIDO-DE 30L",
+  "dungtich": "30 lít",
+  "gia": 3490000,
+  "giagoc": 3790000,
+  "anh": "bnl_fer30_a.png",
+  "ten": "Bình nóng lạnh gián tiếp Ferroli 30 lít MIDO-DE"
+ },
+ "BNL_ARS20RS": {
+  "loai": "Bình nóng lạnh",
+  "hang": "Ariston",
+  "model": "SLIM3 20 RS MT",
+  "dungtich": "20 lít",
+  "gia": 3890000,
+  "giagoc": 3990000,
+  "anh": "bnl_ars20rs_a.png",
+  "ten": "Bình nóng lạnh gián tiếp Ariston 20 lít SLIM3 20 RS MT"
+ },
+ "BNL_ARS20R": {
+  "loai": "Bình nóng lạnh",
+  "hang": "Ariston",
+  "model": "SLIM3 20 R MT",
+  "dungtich": "20 lít",
+  "gia": 3660000,
+  "giagoc": 3790000,
+  "anh": "bnl_ars20r_a.png",
+  "ten": "Bình nóng lạnh gián tiếp Ariston 20 lít SLIM3 20 R MT"
+ },
+ "BNL_ARS30RS": {
+  "loai": "Bình nóng lạnh",
+  "hang": "Ariston",
+  "model": "SLIM3 30 RS MT",
+  "dungtich": "30 lít",
+  "gia": 4240000,
+  "giagoc": 4290000,
+  "anh": "bnl_ars30rs_a.png",
+  "ten": "Bình nóng lạnh gián tiếp Ariston 30 lít SLIM3 30 RS MT 3KW"
+ },
+ "MLN_KGRP10": {
+  "loai": "Máy lọc nước RO",
+  "hang": "Kangaroo",
+  "model": "KGRP10",
+  "dungtich": "10 lõi",
+  "gia": 4690000,
+  "giagoc": 7990000,
+  "anh": "mln_kgrp10_a.png",
+  "ten": "Máy lọc nước RO Hydrogen Kangaroo KGRP10 10 lõi"
+ },
+ "MLN_TSNA1": {
+  "loai": "Máy lọc nước RO",
+  "hang": "Toshiba",
+  "model": "TWP-NA1SVN(K)",
+  "dungtich": "10 lõi",
+  "gia": 5450000,
+  "giagoc": 7190000,
+  "anh": "mln_tsna1_a.png",
+  "ten": "Máy lọc nước RO Hydrogen Toshiba TWP-NA1SVN(K) 10 lõi"
+ },
+ "MLN_SH8800": {
+  "loai": "Máy lọc nước RO",
+  "hang": "Sunhouse",
+  "model": "SHA8800KL",
+  "dungtich": "11 lõi",
+  "gia": 5940000,
+  "giagoc": 7090000,
+  "anh": "mln_sh8800_a.png",
+  "ten": "Máy lọc nước RO Hydrogen Sunhouse UltraPURE SHA8800KL 11 lõi"
+ },
+ "MLN_KG12HA": {
+  "loai": "Máy lọc nước RO",
+  "hang": "Kangaroo",
+  "model": "KG12HA",
+  "dungtich": "12 lõi",
+  "gia": 7690000,
+  "giagoc": 9590000,
+  "anh": "mln_kg12ha_a.png",
+  "ten": "Máy lọc nước RO Hydrogen Kangaroo Sumire KG12HA 12 lõi"
+ },
+ "MLN_TSWA2": {
+  "loai": "Máy lọc nước nóng lạnh",
+  "hang": "Toshiba",
+  "model": "TWP-WA2SVN(K)",
+  "dungtich": "10 lõi",
+  "gia": 7940000,
+  "giagoc": 11490000,
+  "anh": "mln_tswa2_a.png",
+  "ten": "Máy lọc nước RO nóng nguội lạnh Hydrogen Toshiba TWP-WA2SVN(K) 10 lõi"
+ },
+ "MLN_KG10A17": {
+  "loai": "Máy lọc nước nóng lạnh",
+  "hang": "Kangaroo",
+  "model": "KG10A17",
+  "dungtich": "10 lõi",
+  "gia": 7990000,
+  "giagoc": 10990000,
+  "anh": "mln_kg10a17_a.png",
+  "ten": "Máy lọc nước RO nóng nguội lạnh Kangaroo KG10A17 10 lõi"
+ },
+ "MLN_HPN639": {
+  "loai": "Máy lọc nước nóng lạnh",
+  "hang": "Hòa Phát",
+  "model": "HPN639",
+  "dungtich": "12 lõi",
+  "gia": 8440000,
+  "giagoc": 11590000,
+  "anh": "mln_hpn639_a.png",
+  "ten": "Máy lọc nước RO nóng nguội lạnh Hydrogen Hòa Phát HPN639 12 lõi"
+ },
+ "MLN_SH76222": {
+  "loai": "Máy lọc nước nóng lạnh",
+  "hang": "Sunhouse",
+  "model": "SHA76222KL",
+  "dungtich": "11 lõi",
+  "gia": 8490000,
+  "giagoc": 10790000,
+  "anh": "mln_sh76222_a.png",
+  "ten": "Máy lọc nước RO nóng nguội lạnh Hydrogen Sunhouse UltraPURE SHA76222KL 11 lõi"
+ },
+ "MLN_KG12A6": {
+  "loai": "Máy lọc nước nóng lạnh",
+  "hang": "Kangaroo",
+  "model": "KG12A6",
+  "dungtich": "12 lõi",
+  "gia": 8490000,
+  "giagoc": 11590000,
+  "anh": "mln_kg12a6_a.png",
+  "ten": "Máy lọc nước RO nóng nguội lạnh Hydrogen Kangaroo Sumire KG12A6 12 lõi"
+ },
+ "MLN_KAQX26S": {
+  "loai": "Máy lọc nước RO",
+  "hang": "Karofi",
+  "model": "KAQ-X26S",
+  "dungtich": "12 lõi",
+  "gia": 10690000,
+  "giagoc": 10990000,
+  "anh": "mln_kaqx26s_a.png",
+  "ten": "Máy lọc nước RO Hydrogen Karofi KAQ-X26S 12 lõi"
  }
 }
